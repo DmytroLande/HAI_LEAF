@@ -2,7 +2,7 @@
 
 ## Human–AI Legislative Ethical Assessment Framework
 
-**Authors — Dmytro Lande & Leonard Straschnoy**
+**Authors — Dmytro Lande & Leonard Strashnoy**
 
 HAI-LEAF is a methodological framework for human–AI collaboration in the ethical assessment of laws, bills, decrees, and subordinate legislation. It combines provision analysis, stakeholder identification, reconstruction of decision rationales using Throughput Modeling (TPM), consequence analysis, and critical evidence review.
 ![HAI-LEAF Framework](HAI_LEAF.png)
@@ -200,7 +200,7 @@ Evaluation should include justified, unacceptable, and borderline acts across ju
 
 ## Accompanying materials
 
-The project materials include the English research article, the HAI-LEAF v1.0 specification, and the multi-agent assessment prompt. Use the language-specific prompt appropriate to the task and state the report language explicitly. Repository filenames may be normalized when these materials are uploaded.
+The project materials include the [English research article](HAI_LEAF_Article_EN.pdf), the HAI-LEAF v1.0 specification, and the multi-agent assessment prompt. Use the language-specific prompt appropriate to the task and state the report language explicitly. Repository filenames may be normalized when these materials are uploaded.
 
 ## Methodological reference
 
@@ -210,7 +210,9 @@ This reference supplies the TPM components and pathway mapping. The HAI-LEAF wor
 
 ## Attribution
 
-**HAI-LEAF — Dmytro Lande & Leonard Straschnoy.**
+**HAI-LEAF — Dmytro Lande & Leonard Strashnoy.**
+
+Dmytro Lande, Leonard Strashnoy. "A Framework for Human–Multi-Agent AI Collaboration in the Ethical Assessment of Normative Acts." 2026. DOI: [10.13140/rg.2.2.10319.44969](https://doi.org/10.13140/rg.2.2.10319.44969). [Article PDF](HAI_LEAF_Article_EN.pdf).
 
 When referring to this project, identify the authors, framework version, and the specific article or specification used. Use its published bibliographic record or repository identifier when available.
 
